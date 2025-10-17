@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+  </head>
+  <style>
+    .weather-emoji {
+      text-align: center;
+      font: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: blue;
+      padding: 0;
+    }
+    .Weather {
+      text-align: center;
+      margin: 5px;
+    }
+    .temperature {
+      font-weight: 100;
+    }
+    h1 {
+      margin: 0px auto;
+    }
+    .weather-emoji {
+      margin: 0px;
+    }
+    ul {
+      list-style: none;
+      display: block;
+      margin-bottom: 20px;
+      padding: 0;
+    }
+
+    li {
+      display: block;
+      padding: 5px 15px;
+      border: 0px;
+      margin: 0.4px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    li:hover {
+      background: #fff4f2;
+    }
+    .temperature2 {
+      font-style: normal;
+      font-weight: bold;
+    }
+    button {
+      background: blue;
+      color: white;
+      display: block;
+      margin: 0 auto;
+      border: 1px solid blue;
+      border-radius: 70px;
+      padding: 10px 20px;
+      transition: all 200ms ease-in-out;
+      box-shadow: 5px 5px 10px rgba(0, 0, 0, 1px);
+    }
+
+    button:hover {
+      background: red;
+      color: white;
+      cursor: pointer;
+    }
+    .developer {
+      text-align: center;
+      font-style: normal;
+      color: gray;
+    }
+    .day {
+      font-weight: bold;
+    }
+    .middle {
+      margin: 0 auto;
+      display: block;
+      width: fit-content;
+    }
+  </style>
+  <body class="middle">
+    <p class="weather-emoji">⛅</p>
+    <h1>Currently 21° in Tokyo</h1>
+    <div>
+      <h2 class="Weather"><span class="temperature">13°/</span>23°</h2>
+    </div>
+    <ul>
+      <li>
+        <p class="day">🌧️Tomorrow</p>
+        <div class="Weather">
+          <span class="temperature">10°/</span>
+          <span class="temperature2">22°</span>
+        </div>
+      </li>
+      <li>
+        <p class="day">🌥️Saturday</p>
+        <div class="Weather">
+          <span class="temperature">15°/</span>
+          <span class="temperature2">17°</span>
+        </div>
+      </li>
+      <li>
+        <p class="day">☀️Sunday</p>
+        <div class="Weather">
+          <span class="temperature">25°/</span>
+          <span class="temperature2">28°</span>
+        </div>
+      </li>
+    </ul>
+    <button>Change city</button>
+
+    <p class="developer">Coded by Carol B Kewagamang</p>
+    <script>
+      function updateHeading(newHeading) {
+        let h1Header = document.querySelector("h1");
+        h1Header.innerHTML = newHeading;
+      }
+
+      function changeCity() {
+        let cityName = prompt("What city do you live in?");
+        let temperature = prompt("What temperature is it?");
+        let emoji = document.querySelector(".weather-emoji");
+
+        if (temperature <= 0) {
+          emoji.innerHTML = "❄️😢";
+          updateHeading(`Currently ${temperature}°C in ${cityName}`);
+        } else {
+          if (temperature >= 0 && temperature < 10) {
+            emoji.innerHTML = "❄️😢";
+            updateHeading(
+              "Currently " + temperature + "°C" + " in " + cityName
+            );
+          }
+          if (temperature >= 10 && temperature <= 25) {
+            emoji.innerHTML = "❄️😢";
+            updateHeading(
+              "Currently " + temperature + "°C" + " in " + cityName
+            );
+          } else {
+            emoji.innerHTML = "❄️😢";
+            updateHeading(
+              "Currently " + temperature + "°C" + " in " + cityName
+            );
+          }
+        }
+      }
+
+      let pressedButton = document.querySelector("button");
+      pressedButton.addEventListener("click", changeCity);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,76 @@
+.make-red {
+  color: red;
+}
+h1 {
+  font-weight: bold;
+  margin-top: 3px;
+  font-size: medium;
+}
+.section-on-the-right {
+  padding-left: 215px;
+  font-size: 32px;
+}
+.reduced-font-size {
+  font-size: 24px;
+}
+p {
+  margin: 0;
+}
+h4 {
+  font-weight: 100;
+  font-style: normal;
+  color: grey;
+}
+.make-faint-red {
+  color: red;
+  font-weight: 100;
+}
+.make-bold-red {
+  color: red;
+  font-weight: bold;
+}
+li {
+  display: inline-block;
+  margin: 10px;
+}
+ul {
+  list-style: none;
+}
+.make-blue {
+  color: #8064e9;
+  font-weight: bold;
+  text-decoration: underline;
+}
+.make-blue1 {
+  color: white;
+  background: #8064e9;
+  padding: 3px 20px;
+  border: none;
+  border-radius: 3.5px;
+}
+.color-grey {
+  color: grey;
+}
+.container {
+  margin: 0 auto;
+  max-width: 700px;
+  background: white;
+  padding: 20px;
+  border: 1px solid white;
+  border-radius: 20px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+}
+body {
+  background: lightgrey;
+}
+.bottom-paragraph {
+  font-size: 12px;
+  color: grey;
+}
+input[type="text"] {
+  background: rgb(238, 232, 232);
+  border: none;
+  border-radius: 3px;
+  padding: 3px 8px;
+  width: 285px;
+}
